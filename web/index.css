@@ -21,6 +21,9 @@
     --discord-green: #57F287;
 
     --font-outfit: 'Outfit', sans-serif;
+
+    --title-gradient: linear-gradient(110deg, #9dbfdd 0%, rgba(217, 164, 24, 0.45) 50%, #9dbfdd 100%);
+    --title-shimmer-duration: 11s;
 }
 
 * {
@@ -49,7 +52,7 @@ body::before {
 }
 
 ::selection {
-    background: var(--accent-gold);
+    background: #9dbfdd;
     color: var(--text-primary);
 }
 
@@ -103,12 +106,12 @@ body::before {
 }
 
 .glitch {
-    background: linear-gradient(110deg, #9dbfdd 0%, rgba(217, 164, 24, 0.75) 50%, #9dbfdd 100%);
+    background: var(--title-gradient);
     background-size: 200% 100%;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    animation: shimmer 5s linear infinite;
+    animation: shimmer var(--title-shimmer-duration) linear infinite;
 }
 
 @keyframes shimmer {
@@ -338,10 +341,12 @@ body::before {
     font-weight: 800;
     margin-bottom: 1rem;
     line-height: 1.3;
-    background: linear-gradient(to right, var(--accent-heart), var(--accent-gold), var(--accent-blue));
+    background: var(--title-gradient);
+    background-size: 200% 100%;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
+    animation: shimmer var(--title-shimmer-duration) linear infinite;
 }
 
 .section-title p {
@@ -411,6 +416,12 @@ body::before {
     margin-bottom: 1rem;
     position: relative;
     z-index: 1;
+    background: var(--title-gradient);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer var(--title-shimmer-duration) linear infinite;
 }
 
 .feature-card p {
