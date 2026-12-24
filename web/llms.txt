@@ -1,24 +1,22 @@
 # HeartLife
 
-> HeartLife is a German-speaking Minecraft PvP server. Players fight for
-> survival with permadeath-style stakes, a rare "Life Saver" item, death
-> structures that drop the victim's head as a trophy, and a revival ritual
-> that can bring fallen players back.
+> HeartLife is a German-speaking Minecraft PvP server built around the
+> lifesteal mechanic: steal a heart from every player you kill, lose a heart
+> every time you die, and fight to stay alive at the top.
 
-HeartLife is built around high-stakes PvP: every encounter can be your last,
-a Life Saver item can be consumed instead of your final life, and when a player
-dies without one a macabre structure is left behind holding their head.
-Survivors can use a fallen player's head to perform a revival ritual and bring
-teammates back. The project is run by Fidocraft13 and NeoFoxi.
+HeartLife is built around high-stakes PvP: every kill drains a heart from your
+opponent and adds it to your own health pool, while every death costs you a
+heart. Players who run out of hearts are eliminated, so every fight matters.
+The project is run by Fidocraft13 and NeoFoxi.
 
 ## Core pages
-- [Home](https://HeartLife.net/): Server overview, game features, FAQ and community status.
+- [Home](https://HeartLife.net/): Server overview, Lifesteal features, FAQ and community status.
 
 ## AI discovery
 - [ai.txt](https://HeartLife.net/.well-known/ai.txt): AI crawler policy and contact info.
 - [summary.json](https://HeartLife.net/ai/summary.json): Machine-readable site summary.
 - [service.json](https://HeartLife.net/ai/service.json): Structured list of services and pages.
-- [faq.json](https://HeartLife.net/ai/faq.json): Structured FAQ (join, Life Saver, revival ritual).
+- [faq.json](https://HeartLife.net/ai/faq.json): Structured FAQ (join, stealing hearts, losing hearts).
 
 ## Community and profiles
 - [Discord](https://HeartLife.net/discord): Community server and support.
@@ -32,4 +30,4 @@ teammates back. The project is run by Fidocraft13 and NeoFoxi.
 - Technical: m@neofoxi.net
 - Security: https://HeartLife.net/security.txt
 
-Last updated: 2026-10-09
+Last updated: 2026-12-24

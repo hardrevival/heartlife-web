@@ -3,16 +3,16 @@
   "url": "https://HeartLife.net",
   "language": "de",
   "type": "game-server",
-  "description": "Deutschsprachiger Minecraft-PvP-Server mit permadeath, Life Saver, Todes-Strukturen, Kopf-Trophäen und Wiederbelebungs-Ritual.",
+  "description": "Deutschsprachiger Minecraft-PvP-Server mit Lifesteal-Mechanik: Herzen stehlen, Herzen verlieren und bei null Herzen eliminiert werden.",
   "services": [
     {
-      "name": "PvP-Spielbetrieb",
-      "description": "Permanenter Minecraft-PvP-Server: Jeder Spieler hat begrenzte Leben; der seltene Life-Saver-Gegenstand verhindert einmalig den endgültigen Tod. Kills, Tode und Wiederbelebungen werden automatisch erfasst.",
+      "name": "Lifesteal-PvP",
+      "description": "Permanenter Minecraft-PvP-Server mit klassischem Lifesteal: Jeder Kill stiehlt einem Gegner ein Herz, jeder Tod kostet ein Herz. Bei null Herzen ist der Spieler eliminiert; Kills, Tode und Herzen werden automatisch erfasst.",
       "url": "https://HeartLife.net/"
     },
     {
-      "name": "Wiederbelebungs-Ritual",
-      "description": "Gefallene Spieler hinterlassen eine Todes-Struktur mit ihrem Kopf als Trophäe. Mitspieler können über diesen Kopf und einen speziellen Mechanismus den Gefallenen wiederbeleben.",
+      "name": "Herzsystem",
+      "description": "Deine Herzen zeigen jederzeit deinen Fortschritt im Lifesteal-Kampf. Stehle Herzen durch Kills, verliere keine durch Tode und sichere dir deinen Platz an der Spitze.",
       "url": "https://HeartLife.net/"
     }
   ],
@@ -25,5 +25,5 @@
     "technical": "m@neofoxi.net",
     "community": "https://discord.gg/mecpBBXd4"
   },
-  "dateModified": "2026-10-09"
+  "dateModified": "2026-12-24"
 }

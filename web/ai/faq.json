@@ -2,21 +2,21 @@
   "name": "HeartLife",
   "url": "https://HeartLife.net",
   "language": "de",
-  "dateModified": "2026-10-09",
+  "dateModified": "2026-12-24",
   "faq": [
     {
       "question": "Was ist HeartLife?",
-      "answer": "HeartLife ist ein deutschsprachiger Minecraft-PvP-Server. Jede Begegnung kann dein letztes Leben kosten: Stirbst du ohne Life Saver, hinterlässt du eine Todes-Struktur mit deinem Kopf als Trophäe – und kannst nur durch ein Wiederbelebungs-Ritual zurückkehren.",
+      "answer": "HeartLife ist ein deutschsprachiger Minecraft-PvP-Server mit dem klassischen Lifesteal-Prinzip: Jeder Kill stiehlt dem Gegner ein Herz, jeder Tod kostet dich ein Herz. Wer auf null Herzen fällt, ist eliminiert – also zählt jede Entscheidung.",
       "url": "https://HeartLife.net/"
     },
     {
-      "question": "Was ist der Life Saver?",
-      "answer": "Der Life Saver ist ein seltener Gegenstand, den du im Inventar tragen kannst. Aktivierst du ihn, wird er beim Tod statt deines letzten Lebens verbraucht – dein Sicherheitsnetz im PvP.",
+      "question": "Wie funktioniert das Lifesteal-Prinzip?",
+      "answer": "Besiegst du einen Spieler, erhältst du ein Herz von ihm; stirbst du, verlierst du ein Herz. Deine Herzen zeigen deinen Fortschritt und bestimmen, wie lange du im Lifesteal-Kampf mithalten kannst.",
       "url": "https://HeartLife.net/"
     },
     {
-      "question": "Wie funktioniert das Wiederbelebungs-Ritual?",
-      "answer": "Nach dem Tod eines Spielers erscheint eine Todes-Struktur mit seinem abgetrennten Kopf. Ein Spieler kann diesen Kopf aufnehmen und mit einem speziellen Mechanismus verwenden, um den Gefallenen wieder zum Leben zu erwecken.",
+      "question": "Was passiert bei null Herzen?",
+      "answer": "Bei null Herzen bist du eliminiert und kannst nicht mehr weiterkämpfen. Sammle Herzen durch Kills, handle clever und halte dich an der Spitze, bevor es zu spät ist.",
       "url": "https://HeartLife.net/"
     },
     {
